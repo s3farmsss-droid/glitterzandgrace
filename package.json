@@ -1,0 +1,14 @@
+{
+  "name": "glitterz-and-grace-website",
+  "version": "1.0.0",
+  "description": "Premium custom gifting portfolio for Glitterz & Grace",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^4.4.5"
+  }
+}
